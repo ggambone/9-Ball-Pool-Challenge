@@ -2,7 +2,7 @@
 Your first Drafter website!
 
 ## Project Demonstration Video
-[Watch the 9-Ball Pool Challenge Demonstration](https://github.com/ggambone/9-Ball-Pool-Challenge/blob/main/9-Ball%20Challenge%20Video%20Tutorial.mp4)
+[Watch the 9-Ball Pool Challenge Demonstration](https://drive.google.com/file/d/1vcEPqElJhQIHaRkZ7ujIVY2P8jyJAxB4/view?usp=drive_link)
 
 ## Planning Documents
 [CS1 Final Project Planning](CS1%20Final%20Project%20Planning.pdf)
