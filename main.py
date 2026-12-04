@@ -432,6 +432,7 @@ def menu(state: State) -> Page:
         SelectBox("difficulty",
                   ["Beginner", "Intermediate", "Advanced"],
                   state.difficulty),
+        "\n",
         CheckBox("show_explanations", state.show_explanations),
         " Show explanations after each question",
         "\n",
@@ -901,7 +902,9 @@ def scenario_results(state: State) -> Page:
         "Here is a review of your decisions:",
         "\n"
     ]
-
+    content.append(Button("Play Again", "start_scenarios"))
+    content.append(Button("Return to Menu", "menu"))
+    
     scenario_number = 0
 
     for current_scenario in state.scenarios:
@@ -921,10 +924,8 @@ def scenario_results(state: State) -> Page:
 
         scenario_number = scenario_number + 1
 
-    content.append(Button("Play Again", "start_scenarios"))
-    content.append(Button("Return to Menu", "menu"))
-
     return Page(state, content)
+    
 
 def test_display_route(route_function):
     """
